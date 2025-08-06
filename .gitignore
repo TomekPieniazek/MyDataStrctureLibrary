@@ -6,7 +6,7 @@
 *.lo
 *.o
 *.obj
-
+/.idea
 # Precompiled Headers
 *.gch
 *.pch
@@ -19,6 +19,8 @@
 # Fortran module files
 *.mod
 *.smod
+/cmake-build-debug
+.gitattributes
 
 # Compiled Static libraries
 *.lai
